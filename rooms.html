@@ -1,280 +1,107 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rooms & Facilities – Villa de Jojo</title>
-  <meta name="description" content="Explore three room types at Villa de Jojo in Galle with photos, amenities, and facilities." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
-  <!-- Font Awesome for social icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="icon" href="favicon.ico" />
+  <title>Rooms | Villa de Jojo, Galle</title>
+  <meta name="description" content="Explore the room collection at Villa de Jojo in Galle, Sri Lanka with immersive room details, villa facilities, and booking information." />
+  <meta property="og:title" content="Rooms | Villa de Jojo, Galle" />
+  <meta property="og:description" content="Three room moods, one tropical address in Galle." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/bedroom.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{--ink:#0a1a12;--ink-soft:#10231a;--cream:#f5f0e8;--cream-deep:#ece4d7;--gold:#b89a5e;--text:rgba(245,240,232,.94);--text-dark:rgba(10,26,18,.88);--muted-dark:rgba(10,26,18,.64);--shadow-lg:0 30px 80px rgba(3,8,6,.28);--shadow-md:0 20px 50px rgba(3,8,6,.18);--radius-md:1.5rem;--radius-lg:2rem;--radius-xl:2.75rem;--container:1180px;--wide:1380px;--font-display:"Cormorant Garamond",Georgia,serif;--font-body:"DM Sans",system-ui,sans-serif;--ease:cubic-bezier(.2,1,.22,1);--header-height:84px;--section-space:clamp(4.5rem,8vw,8rem)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;min-height:100vh;font-family:var(--font-body);color:var(--text-dark);background:radial-gradient(circle at top left,rgba(184,154,94,.08),transparent 26%),linear-gradient(180deg,#f8f4ed 0%,var(--cream) 34%,#efe7d9 100%);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;position:relative}body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.8'/%3E%3C/svg%3E");mix-blend-mode:soft-light}body.nav-open,body.lightbox-open{overflow:hidden}img{display:block;width:100%;height:auto}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{border:0;background:none;padding:0;color:inherit}::selection{background:rgba(184,154,94,.25);color:var(--ink)}.container,.wide{width:min(calc(100% - 2rem),var(--container));margin-inline:auto;position:relative;z-index:1}.wide{width:min(calc(100% - 2rem),var(--wide))}.section{padding:var(--section-space) 0;position:relative}.section--soft{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(184,154,94,.08));border-top:1px solid rgba(10,26,18,.06);border-bottom:1px solid rgba(10,26,18,.06)}.section-label{display:inline-flex;align-items:center;gap:.8rem;margin:0 0 1.1rem;letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}.section-label::before{content:"";width:2.8rem;height:1px;background:currentColor}.section-head,.stay-copy,.faq-copy{display:grid;gap:1rem}.section-head h2,.stay-copy h2,.faq-copy h2{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(2.8rem,6vw,5rem);line-height:.94;letter-spacing:-.02em;color:var(--ink)}.section-head p,.stay-copy p,.faq-copy p{margin:0;max-width:42rem;font-size:1rem;line-height:1.8;color:var(--muted-dark)}.button{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:3.4rem;padding:.85rem 1.55rem;border-radius:999px;border:1px solid transparent;background:var(--ink);color:var(--cream);font-size:.92rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;transition:transform .5s var(--ease),border-color .5s var(--ease),background-color .5s var(--ease),color .5s var(--ease),box-shadow .5s var(--ease)}.button:hover,.button:focus-visible{transform:translateY(-2px);box-shadow:0 16px 32px rgba(10,26,18,.18)}.button--gold{background:var(--gold);color:var(--ink)}.button--ghost{border-color:rgba(245,240,232,.18);background:rgba(245,240,232,.05);color:var(--cream);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.button--light{border-color:rgba(10,26,18,.12);background:transparent;color:var(--ink)}.site-header{position:fixed;inset:0 0 auto;z-index:20;padding:1.1rem 0;transition:padding .45s var(--ease)}.site-header::before{content:"";position:absolute;inset:0;background:rgba(10,26,18,0);border-bottom:1px solid rgba(245,240,232,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .45s var(--ease),border-color .45s var(--ease),backdrop-filter .45s var(--ease),-webkit-backdrop-filter .45s var(--ease)}.site-header.is-scrolled{padding:.7rem 0}.site-header.is-scrolled::before{background:rgba(10,26,18,.56);border-color:rgba(245,240,232,.12);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}.header-row{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;position:relative;z-index:1}.brand{display:inline-grid;gap:.15rem;color:var(--cream);text-transform:uppercase}.brand strong{font-size:1rem;font-weight:700;letter-spacing:.22em}.brand span{font-size:.68rem;letter-spacing:.28em;color:rgba(245,240,232,.7)}.nav-links{display:flex;align-items:center;gap:1.4rem;color:rgba(245,240,232,.84)}.nav-links>a{position:relative;font-size:.88rem;letter-spacing:.14em;text-transform:uppercase}.nav-links>a:not(.button)::after{content:"";position:absolute;left:0;bottom:-.45rem;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}.nav-links>a:hover::after,.nav-links>a:focus-visible::after,.nav-links>a[aria-current="page"]::after{transform:scaleX(1)}.nav-toggle{display:none;place-items:center;width:3rem;height:3rem;border-radius:999px;border:1px solid rgba(245,240,232,.16);color:var(--cream);cursor:pointer}.nav-toggle svg,.mobile-close svg{width:1.1rem;height:1.1rem}.mobile-nav{position:fixed;inset:0;z-index:19;display:grid;align-content:start;gap:2rem;padding:6rem 1.25rem 2rem;background:radial-gradient(circle at top right,rgba(184,154,94,.2),transparent 28%),linear-gradient(180deg,rgba(10,26,18,.98),rgba(6,17,12,.98));color:var(--cream);transform:translateY(-100%);opacity:0;pointer-events:none;transition:transform .65s var(--ease),opacity .45s var(--ease)}.mobile-nav.open{transform:translateY(0);opacity:1;pointer-events:auto}.mobile-nav-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}.mobile-close{display:inline-grid;place-items:center;width:3rem;height:3rem;border-radius:999px;border:1px solid rgba(245,240,232,.14);cursor:pointer}.mobile-nav-links{display:grid;gap:.4rem}.mobile-nav-links a{display:inline-block;padding:.35rem 0;font-family:var(--font-display);font-size:clamp(2.4rem,8vw,4.4rem);line-height:.95;letter-spacing:-.02em}.mobile-nav-footer{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.82rem;color:rgba(245,240,232,.68);letter-spacing:.12em;text-transform:uppercase}.subhero{position:relative;min-height:78svh;display:grid;align-items:end;padding:max(7rem,var(--header-height)) 0 4rem;background:var(--ink);color:var(--cream);overflow:clip}.subhero::before,.subhero::after{content:"";position:absolute;inset:0}.subhero::before{background:url("images/bedroom.jpg") center/cover no-repeat;opacity:.26;transform:scale(1.08)}.subhero::after{background:linear-gradient(180deg,rgba(5,10,8,.2),rgba(5,10,8,.82)),radial-gradient(circle at 25% 25%,rgba(184,154,94,.12),transparent 28%)}.subhero-content{position:relative;z-index:1;width:min(calc(100% - 2rem),var(--wide));margin-inline:auto;display:grid;gap:1.2rem}.subhero .section-label,.subhero p{color:rgba(245,240,232,.78)}.subhero h1{margin:0;max-width:11ch;font-family:var(--font-display);font-size:clamp(4rem,10vw,8rem);line-height:.88;letter-spacing:-.04em;font-weight:600}.subhero h1 em{font-style:italic;color:var(--gold);font-weight:500}.subhero p{margin:0;max-width:40rem;line-height:1.8}.subhero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+    .stay-block{padding:clamp(3.5rem,6vw,6rem) 0;min-height:100svh;display:grid;align-items:center}.stay-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(2rem,6vw,6rem);align-items:center}.stay-grid.reverse .room-media{order:2}.stay-grid.reverse .stay-copy{order:1}.room-media{position:relative}.room-media a{display:block;position:relative;overflow:hidden;border-radius:var(--radius-xl);box-shadow:var(--shadow-lg);background:var(--ink)}.room-media a::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,18,.05),rgba(10,26,18,.28));z-index:1}.room-media img{height:min(84svh,52rem);object-fit:cover;transition:transform 1.15s var(--ease),filter 1.15s var(--ease)}.room-media a:hover img,.room-media a:focus-visible img{transform:scale(1.08);filter:saturate(1.03)}.view-chip{position:absolute;left:1.2rem;bottom:1.2rem;z-index:2;padding:.55rem .9rem;border-radius:999px;background:rgba(10,26,18,.72);border:1px solid rgba(245,240,232,.12);color:var(--cream);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}.room-kicker{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}.stay-copy h2{max-width:8ch}.stay-copy p{max-width:34rem}.stay-meta{display:flex;flex-wrap:wrap;gap:.55rem}.stay-meta span{padding:.5rem .82rem;border-radius:999px;background:rgba(184,154,94,.1);border:1px solid rgba(184,154,94,.16);color:var(--ink);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}.tick-list{list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:.9rem}.tick-list li{display:flex;gap:.85rem;align-items:flex-start;color:var(--muted-dark);line-height:1.7}.tick-list svg{flex:0 0 auto;width:1rem;height:1rem;margin-top:.45rem;color:var(--gold)}.stay-actions{display:flex;flex-wrap:wrap;gap:.9rem;padding-top:.4rem}.facility-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.facility-card{padding:1.5rem;border-radius:1.8rem;border:1px solid rgba(10,26,18,.08);background:rgba(255,255,255,.4);box-shadow:0 18px 40px rgba(10,26,18,.05);transition:transform .45s var(--ease),background-color .45s var(--ease),color .45s var(--ease),border-color .45s var(--ease)}.facility-card:hover{transform:translateY(-4px);background:var(--ink);color:var(--cream);border-color:rgba(184,154,94,.28)}.facility-card .num{display:inline-flex;margin-bottom:1rem;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.facility-card h3{margin:0 0 .75rem;font-family:var(--font-display);font-size:2rem;line-height:.96;font-weight:600}.facility-card p{margin:0;line-height:1.75;color:inherit}.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:start}.faq-copy{position:sticky;top:calc(var(--header-height) + 2rem)}.faq-list{display:grid;gap:.9rem}.faq-item{border-radius:1.4rem;border:1px solid rgba(10,26,18,.08);background:rgba(255,255,255,.45);overflow:hidden}.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 1.3rem;text-align:left;cursor:pointer}.faq-question span:first-child{font-family:var(--font-display);font-size:1.8rem;line-height:1;font-weight:600;color:var(--ink)}.faq-plus{display:inline-grid;place-items:center;flex:0 0 auto;width:2.2rem;height:2.2rem;border-radius:999px;border:1px solid rgba(10,26,18,.12);color:var(--gold);transition:transform .35s var(--ease),background-color .35s var(--ease)}.faq-answer{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}.faq-answer p{margin:0;padding:0 1.3rem 1.3rem;line-height:1.8;color:var(--muted-dark)}.faq-item.is-open .faq-plus{transform:rotate(45deg);background:rgba(184,154,94,.12)}.cta-band{padding:clamp(3rem,6vw,5rem) 1.5rem;border-radius:var(--radius-xl);background:radial-gradient(circle at top right,rgba(184,154,94,.18),transparent 28%),linear-gradient(180deg,rgba(10,26,18,.98),rgba(7,18,13,.98));color:var(--cream);text-align:center;box-shadow:var(--shadow-lg)}.cta-band h2{margin:0 0 .8rem;font-family:var(--font-display);font-size:clamp(3rem,6vw,4.8rem);line-height:.92;font-weight:600}.cta-band p{margin:0 auto 1.4rem;max-width:36rem;line-height:1.8;color:rgba(245,240,232,.74)}.site-footer{position:relative;padding:2rem 0 2.4rem;background:#08140d;color:rgba(245,240,232,.7)}.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}.footer-grid .brand{color:var(--cream)}.footer-nav{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}.footer-social{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}.icon-link{display:inline-grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:999px;border:1px solid rgba(245,240,232,.1);color:var(--cream);background:rgba(245,240,232,.03);transition:transform .45s var(--ease),border-color .45s var(--ease),color .45s var(--ease)}.icon-link:hover,.icon-link:focus-visible{transform:translateY(-2px);border-color:rgba(184,154,94,.34);color:var(--gold)}.icon-link svg{width:1.1rem;height:1.1rem;fill:currentColor}.icon-link.booking{font-size:.84rem;letter-spacing:.08em;font-weight:700}.lightbox{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:1rem;background:rgba(5,12,9,.88);opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}.lightbox.open{opacity:1;pointer-events:auto}.lightbox-dialog{position:relative;width:min(100%,72rem);padding:1rem;border-radius:1.8rem;border:1px solid rgba(245,240,232,.12);background:rgba(10,26,18,.92);box-shadow:var(--shadow-lg)}.lightbox-close{position:absolute;top:1rem;right:1rem;display:inline-grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:999px;border:1px solid rgba(245,240,232,.14);background:rgba(245,240,232,.04);color:var(--cream);cursor:pointer}.lightbox img{width:100%;max-height:min(80vh,52rem);object-fit:cover;border-radius:1.25rem}.lightbox figcaption{padding-top:.9rem;color:rgba(245,240,232,.72);letter-spacing:.08em;text-transform:uppercase;font-size:.74rem}.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;z-index:40;pointer-events:none;opacity:0;mix-blend-mode:multiply;transition:opacity .25s ease,transform .2s ease}.cursor-dot{width:.5rem;height:.5rem;margin:-.25rem 0 0 -.25rem;border-radius:50%;background:var(--gold)}.cursor-ring{width:2.6rem;height:2.6rem;margin:-1.3rem 0 0 -1.3rem;border-radius:50%;border:1px solid rgba(184,154,94,.65);background:rgba(184,154,94,.08)}.cursor-dot.is-visible,.cursor-ring.is-visible{opacity:1}body.cursor-hover .cursor-ring{transform:scale(1.25);background:rgba(184,154,94,.14)}body.cursor-down .cursor-ring{transform:scale(.82)}[data-reveal]{opacity:0;transform:translateY(2rem);transition:opacity .9s var(--ease),transform .9s var(--ease)}[data-reveal="left"]{transform:translateX(-2.8rem)}[data-reveal="right"]{transform:translateX(2.8rem)}[data-reveal].is-visible{opacity:1;transform:translate(0,0)}@media (max-width:1000px){.facility-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.faq-grid,.stay-grid{grid-template-columns:1fr}.faq-copy{position:relative;top:0}.stay-grid.reverse .room-media,.stay-grid.reverse .stay-copy{order:initial}}@media (max-width:920px){.nav-links{display:none}.nav-toggle{display:inline-grid}}@media (max-width:760px){.facility-grid{grid-template-columns:1fr}.room-media img{height:60svh}.footer-grid{align-items:flex-start;flex-direction:column}}@media (hover:none),(pointer:coarse){html,body,a,button,input,textarea{cursor:auto!important}.cursor-dot,.cursor-ring{display:none}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+  </style>
 </head>
-<body class="rooms-page">
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html#home" aria-label="Villa de Jojo home">
-        <img src="images/logo.jpg" alt="Villa de Jojo logo" />
-      </a>
-      <nav class="nav" aria-label="Main">
-        <a href="index.html#about">About</a>
-        <a href="rooms.html">Rooms & Facilities</a>
-        <a href="index.html#gallery">Gallery</a>
-        <a href="index.html#location">Location</a>
-        <a href="index.html#contact">Contact</a>
-        <a class="btn" href="https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box" target="_blank" rel="noopener">Book Now</a>
-      </nav>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <header class="site-header" data-header>
+    <div class="wide header-row">
+      <a class="brand" href="index.html" aria-label="Villa de Jojo home"><strong>Villa de Jojo</strong><span>Galle, Sri Lanka</span></a>
+      <nav class="nav-links" aria-label="Primary"><a href="index.html#about">About</a><a href="#stays" aria-current="page">Rooms</a><a href="index.html#gallery">Gallery</a><a href="index.html#location">Location</a><a href="index.html#contact">Contact</a><a class="button button--gold" href="#" data-booking-link>Book Now</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" data-nav-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></button>
     </div>
   </header>
-
+  <aside class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-head"><a class="brand" href="index.html" aria-label="Villa de Jojo home"><strong>Villa de Jojo</strong><span>Room Collection</span></a><button class="mobile-close" type="button" aria-label="Close navigation" data-nav-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></button></div>
+    <nav class="mobile-nav-links" aria-label="Mobile"><a href="index.html">Home</a><a href="#stays">Rooms</a><a href="#faq">FAQ</a><a href="index.html#contact">Contact</a><a href="#" data-booking-link>Book Now</a></nav>
+    <div class="mobile-nav-footer"><span>Three room moods</span><span>Luxury villa rhythm</span><span>Galle, Sri Lanka</span></div>
+  </aside>
   <main>
-    <!-- Page Hero -->
     <section class="subhero">
-      <div class="container subhero-inner">
-        <h1>Rooms & Facilities</h1>
-        <p>Choose from three cozy room types designed for quiet comfort. Scroll to see details, amenities, and photos.</p>
+      <div class="subhero-content">
+        <p class="section-label" data-reveal>Room Collection</p>
+        <h1 data-reveal>Three room moods, one quiet <em>address</em>.</h1>
+        <p data-reveal>Each room at Villa de Jojo is designed as its own atmosphere, while staying loyal to the villa's larger rhythm of calm, warmth, and intentional detail.</p>
+        <div class="subhero-actions" data-reveal><a class="button button--gold" href="#" data-booking-link>Book Now</a><a class="button button--ghost" href="#faq">Read FAQ</a></div>
       </div>
     </section>
-
-    <!-- Rooms Elegant List -->
-    <section class="section">
-      <div class="container">
-        <div class="room-list">
-          <!-- Deluxe Room -->
-          <article class="room-block">
-            <div class="room-photo">
-              <a href="images/bedroom.jpg" data-lightbox>
-                <img src="images/bedroom.jpg" alt="Deluxe room with king bed" />
-              </a>
-            </div>
-            <div class="room-info">
-              <div class="room-header">
-                <h2>Deluxe Room</h2>
-                <div class="room-tags">
-                  <span class="badge">2 Guests</span>
-                  <span class="badge">King Bed</span>
-                  <span class="badge">Ensuite</span>
-                </div>
-              </div>
-              <p>Spacious and calm, with a king bed, private bathroom, air-conditioning, and soft natural light. Ideal for couples or solo travelers who love extra space.</p>
-              <ul class="amenities">
-                <li>Air-conditioning</li>
-                <li>Private bathroom with hot water</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Wardrobe & writing desk</li>
-              </ul>
-              <div class="room-actions">
-                <a class="btn" href="https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box" target="_blank" rel="noopener">Book Now</a>
-                <a class="btn ghost" href="#facilities">See Facilities</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Garden View Room -->
-          <article class="room-block reverse">
-            <div class="room-photo">
-              <a href="images/balcony.jpg" data-lightbox>
-                <img src="images/balcony.jpg" alt="Garden view room with balcony" />
-              </a>
-            </div>
-            <div class="room-info">
-              <div class="room-header">
-                <h2>Garden View Room</h2>
-                <div class="room-tags">
-                  <span class="badge">2 Guests</span>
-                  <span class="badge">Queen Bed</span>
-                  <span class="badge">Garden Outlook</span>
-                </div>
-              </div>
-              <p>Cozy, bright room facing the tropical greens. A restful spot with easy access to the pool and common spaces.</p>
-              <ul class="amenities">
-                <li>Air-conditioning</li>
-                <li>Garden outlook</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Shared or semi‑private bathroom</li>
-              </ul>
-              <div class="room-actions">
-                <a class="btn" href="https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box" target="_blank" rel="noopener">Book Now</a>
-                <a class="btn ghost" href="#facilities">See Facilities</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Family Room -->
-          <article class="room-block">
-            <div class="room-photo">
-              <a href="images/family.jpg" data-lightbox>
-                <img src="images/family.jpg" alt="Family room with additional bed" />
-              </a>
-            </div>
-            <div class="room-info">
-              <div class="room-header">
-                <h2>Family Room</h2>
-                <div class="room-tags">
-                  <span class="badge">3–4 Guests</span>
-                  <span class="badge">1 Queen + 1 Single</span>
-                </div>
-              </div>
-              <p>Flexible layout for small families or friends. Bright and comfortable, close to shared spaces with options for an extra bed.</p>
-              <ul class="amenities">
-                <li>Air-conditioning</li>
-                <li>Extra bed on request</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Ample storage</li>
-              </ul>
-              <div class="room-actions">
-                <a class="btn" href="https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box" target="_blank" rel="noopener">Book Now</a>
-                <a class="btn ghost" href="#facilities">See Facilities</a>
-              </div>
-            </div>
-          </article>
-        </div>
+    <section class="section" id="stays">
+      <div class="wide section-head" data-reveal><p class="section-label">Stays</p><h2>Immersive room narratives rather than generic listings.</h2><p>Browse the room collection as a sequence of spaces, materials, outlooks, and practical comforts shaped for couples, friends, and family stays.</p></div>
+      <div class="wide">
+        <article class="stay-block" id="garden-king"><div class="stay-grid"><div class="room-media" data-reveal="left"><a href="images/suite.jpg" data-lightbox data-caption="Garden King room in soft daylight."><img src="images/suite.jpg" alt="Garden King room at Villa de Jojo" /><span class="view-chip">View full image</span></a></div><div class="stay-copy" data-reveal="right"><span class="room-kicker">01 / Suite with Garden View</span><h2>Quiet, tactile, restorative.</h2><div class="stay-meta"><span>3 Guests</span><span>King Bed</span><span>Calm lighting</span></div><p>The most cocooned of the room stories: clean-lined, softly lit, and designed for guests who want a stay that feels private, elegant, and deeply restful.</p><ul class="tick-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Ideal for couples or solo guests who want a more spacious, slower stay.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Balanced with air-conditioning, understated styling, and easy comfort.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Perfect after beach mornings, fort walks, and late tropical dinners.</li></ul><div class="stay-actions"><a class="button button--gold" href="#" data-booking-link>Reserve This Stay</a><a class="button button--light" href="images/bedroom.jpg" data-lightbox data-caption="Garden King room in soft daylight.">Open Lightbox</a></div></div></div></article>
+        <article class="stay-block" id="balcony-room"><div class="stay-grid reverse"><div class="room-media" data-reveal="right"><a href="images/double.jpg" data-lightbox data-caption="Balcony room with layered tropical outlook."><img src="images/double.jpg" alt="Balcony room at Villa de Jojo" /><span class="view-chip">View full image</span></a></div><div class="stay-copy" data-reveal="left"><span class="room-kicker">02 / Deluxe Double Room</span><h2>More breeze, more outlook, more connection to the garden.</h2><div class="stay-meta"><span>2 Guests</span><span>Balcony access</span><span>Garden view</span></div><p>This is the stay for guests who want to feel the villa's exterior life more closely: filtered sunlight, open-air transitions, and a visual connection to the green edges of the property.</p><ul class="tick-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>A naturally social choice while still retaining a boutique, composed mood.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Works beautifully for couples who want indoor comfort with an outdoor feeling.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>A strong fit for longer mornings and slower returns after town.</li></ul><div class="stay-actions"><a class="button button--gold" href="#" data-booking-link>Book the Balcony Room</a><a class="button button--light" href="images/balcony.jpg" data-lightbox data-caption="Balcony room with layered tropical outlook.">Open Lightbox</a></div></div></div></article>
+        <article class="stay-block" id="family-room"><div class="stay-grid"><div class="room-media" data-reveal="left"><a href="images/family.jpg" data-lightbox data-caption="Family room arranged for shared stays."><img src="images/family.jpg" alt="Family room at Villa de Jojo" /><span class="view-chip">View full image</span></a></div><div class="stay-copy" data-reveal="right"><span class="room-kicker">03 / Superior Villa</span><h2>Flexible, spacious, and still design-led.</h2><div class="stay-meta"><span>Up to 5 Guests</span><span>Shared stay</span><span>Warm design</span></div><p>For small families or friends traveling together, this room keeps the villa's visual calm intact while offering a more versatile footprint and easier day-to-day comfort.</p><ul class="tick-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Designed for togetherness without feeling crowded or utilitarian.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Well suited to flexible sleeping arrangements and longer coast itineraries.</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>Family-friendly without drifting away from the villa's boutique character.</li></ul><div class="stay-actions"><a class="button button--gold" href="#" data-booking-link>Reserve the Family Room</a><a class="button button--light" href="images/family.jpg" data-lightbox data-caption="Family room arranged for shared stays.">Open Lightbox</a></div></div></div></article>
       </div>
     </section>
-
-    <!-- Filters -->
-    <section class="section">
-      <div class="container">
-        <div class="chips" role="tablist" aria-label="Filter room types">
-          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="chip" data-filter="deluxe" role="tab">Deluxe Room</button>
-          <button class="chip" data-filter="garden" role="tab">Garden View</button>
-          <button class="chip" data-filter="family" role="tab">Family Room</button>
-        </div>
-
-        <!-- Rooms grid -->
-        <div class="rooms-grid" id="roomsGrid">
-
-          <!-- Deluxe Room -->
-          <article class="room-card" data-type="deluxe">
-            <div class="room-media">
-              <a href="images/rooms/deluxe_1.jpg" data-lightbox>
-                <img src="images/bedroom.jpg" alt="Deluxe room king bed" />
-              </a>
-              <div class="room-tags">
-                <span class="badge">2 Guests</span>
-                <span class="badge">King Bed</span>
-              </div>
-            </div>
-            <div class="room-body">
-              <h2>Deluxe Room</h2>
-              <p>Spacious king‑bed room with minimalist décor, AC, private bathroom, and a small seating area. Perfect for couples or solo travelers who want extra space.</p>
-              <ul class="amenities">
-                <li>Air‑conditioning</li>
-                <li>Private bathroom with hot water</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Wardrobe & desk</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Garden View Room -->
-          <article class="room-card" data-type="garden">
-            <div class="room-media">
-              <a href="images/rooms/garden_1.jpg" data-lightbox>
-                <img src="images/gar" alt="Garden view room with greenery" />
-              </a>
-              <div class="room-tags">
-                <span class="badge">2 Guests</span>
-                <span class="badge">Queen Bed</span>
-              </div>
-            </div>
-            <div class="room-body">
-              <h2>Garden View Room</h2>
-              <p>Cozy queen‑bed room facing the tropical garden. A calm spot with plenty of natural light and easy access to the pool.</p>
-              <ul class="amenities">
-                <li>Air‑conditioning</li>
-                <li>Garden outlook</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Shared or semi‑private bathroom</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- Family Room -->
-          <article class="room-card" data-type="family">
-            <div class="room-media">
-              <a href="images/family.jpg" data-lightbox>
-                <img src="images/family.jpg" alt="Family room with extra bed" />
-              </a>
-              <div class="room-tags">
-                <span class="badge">3–4 Guests</span>
-                <span class="badge">1 Queen + 1 Single</span>
-              </div>
-            </div>
-            <div class="room-body">
-              <h2>Family Room</h2>
-              <p>Flexible layout for small families or friends, with extra bed options. Comfortable, bright, and close to shared spaces.</p>
-              <ul class="amenities">
-                <li>Air‑conditioning</li>
-                <li>Extra bed on request</li>
-                <li>Fast Wi‑Fi</li>
-                <li>Spacious storage</li>
-              </ul>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Facilities Section -->
-    <section class="section alt">
-      <div class="container">
-        <h2>Facilities</h2>
-        <div class="facilities-grid">
-          <div class="facility">
-            <div class="icon" aria-hidden="true">🏊</div>
-            <h3>Swimming Pool</h3>
-            <p>Relax and refresh in a quiet outdoor pool bordered by tropical greens.</p>
-          </div>
-          <div class="facility">
-            <div class="icon" aria-hidden="true">🌴</div>
-            <h3>Tropical Garden</h3>
-            <p>Shaded nooks and sunny corners – perfect for reading or a morning tea.</p>
-          </div>
-          <div class="facility">
-            <div class="icon" aria-hidden="true">🛜</div>
-            <h3>Fast Wi‑Fi</h3>
-            <p>Work or stream with reliable connectivity across the villa.</p>
-          </div>
-          <div class="facility">
-            <div class="icon" aria-hidden="true">🅿️</div>
-            <h3>On‑site Parking</h3>
-            <p>Private parking available for guests; EV charging by arrangement.</p>
-          </div>
-        </div>
-        <p class="mini-note">Note: Layouts and furnishings can vary slightly by room. Ask the host if you have special requirements.</p>
-      </div>
-    </section>
+    <section class="section section--soft" id="facilities"><div class="wide"><div class="section-head" data-reveal><p class="section-label">Villa Facilities</p><h2>The practical layer is as considered as the visual one.</h2><p>Across all room types, the villa keeps the same essential comforts within reach: pool time, connectivity, a measured breakfast rhythm, and local guidance when you need it.</p></div><div class="facility-grid"><article class="facility-card" data-reveal><span class="num">01</span><h3>Pool access</h3><p>A quiet, palm-framed pool designed for cooling down after the coast or stretching a slow morning into lunch.</p></article><article class="facility-card" data-reveal><span class="num">02</span><h3>Breakfast rhythm</h3><p>Fresh, easy mornings with a sense of care, best enjoyed in the garden before the day begins to move.</p></article><article class="facility-card" data-reveal><span class="num">03</span><h3>Fast Wi-Fi</h3><p>Reliable connection for planning, working lightly, or letting your playlist follow the stay from room to pool.</p></article><article class="facility-card" data-reveal><span class="num">04</span><h3>Host guidance</h3><p>Practical help with local movement, timing, and recommendations so the stay feels calm rather than logistical.</p></article></div></div></section>
+    <section class="section" id="faq"><div class="wide faq-grid"><div class="faq-copy" data-reveal="left"><p class="section-label">FAQ</p><h2>Useful details before you arrive.</h2><p>The essentials for choosing the right room and planning a smoother stay in Galle.</p></div><div class="faq-list" data-reveal="right"><div class="faq-item is-open"><button class="faq-question" type="button" aria-expanded="true" data-faq-toggle><span>What time are check-in and check-out?</span><span class="faq-plus">+</span></button><div class="faq-answer" data-faq-panel><p>Check-in is from 14:00 and check-out is by 12:00 noon. If your plans differ, it is worth contacting the villa ahead of time to see what can be arranged.</p></div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" data-faq-toggle><span>Is breakfast available?</span><span class="faq-plus">+</span></button><div class="faq-answer" data-faq-panel><p>Breakfast is part of the villa's gentler pace and may be arranged on request. If breakfast matters to your stay, mention it when you book or write ahead directly.</p></div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" data-faq-toggle><span>Which room is best for families?</span><span class="faq-plus">+</span></button><div class="faq-answer" data-faq-panel><p>The Family Room is the most flexible choice for small families or friends sharing, while still keeping the same warm, elevated design language found across the villa.</p></div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" data-faq-toggle><span>How should I reserve a stay?</span><span class="faq-plus">+</span></button><div class="faq-answer" data-faq-panel><p>The fastest route is Booking.com using the direct reservation link on this page. For specific questions, you can also email the villa before or after booking.</p></div></div></div></div></section>
+    <section class="section"><div class="wide cta-band" data-reveal><h2>Reserve your quiet address in Galle.</h2><p>Choose the room mood that fits your trip, then book directly through the villa's live Booking.com listing.</p><a class="button button--gold" href="#" data-booking-link>Book Now</a></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Villa de Jojo • Galle, Sri Lanka</p>
-      <div class="sm">
-        <a href="https://www.instagram.com/villadejojo/" aria-label="Instagram" target="_blank" rel="noopener">
-          <i class="fab fa-instagram"></i>
-        </a>
-
-        <a href="https://www.facebook.com/villadejojo" aria-label="Facebook" target="_blank" rel="noopener">
-          <i class="fab fa-facebook"></i>
-        </a>
-
-        <a class="booking-badge" href="https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box" target="_blank" rel="noopener" aria-label="Booking.com">Booking.com</a>
-      </div>
-    </div>
-  </footer>
-
-
-  <script src="script.js"></script>
+  <footer class="site-footer"><div class="wide footer-grid"><a class="brand" href="index.html" aria-label="Villa de Jojo home"><strong>Villa de Jojo</strong><span>Room Collection</span></a><nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="#stays">Rooms</a><a href="#faq">FAQ</a><a href="index.html#contact">Contact</a></nav><div class="footer-social"><a class="icon-link" href="https://www.instagram.com/villadejojo/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm8.7 1.8a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8ZM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 1.8A3.2 3.2 0 1 1 8.8 12 3.2 3.2 0 0 1 12 8.8Z" /></svg></a><a class="icon-link" href="https://www.facebook.com/villadejojo" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.24-1.4 1.45-1.4h1.55V4.8a18.9 18.9 0 0 0-2.26-.12c-2.24 0-3.78 1.37-3.78 3.88v2.16H8v2.9h2.34V21h3.06Z" /></svg></a><a class="icon-link booking" href="#" data-booking-link aria-label="Booking.com">BK</a></div></div></footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><figure class="lightbox-dialog"><button class="lightbox-close" type="button" aria-label="Close image" data-lightbox-close>×</button><img src="" alt="" /><figcaption data-lightbox-caption></figcaption></figure></div>
+  <script>
+    (() => {
+      const BOOKING_URL = "https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box";
+      const bookingLinks = document.querySelectorAll("[data-booking-link]");
+      const header = document.querySelector("[data-header]");
+      const navToggle = document.querySelector("[data-nav-toggle]");
+      const navClose = document.querySelector("[data-nav-close]");
+      const mobileNav = document.getElementById("mobileNav");
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = lightbox?.querySelector("img");
+      const lightboxCaption = lightbox?.querySelector("[data-lightbox-caption]");
+      let lightboxSource = null;
+      bookingLinks.forEach((link) => { link.href = BOOKING_URL; link.target = "_blank"; link.rel = "noopener"; });
+      const syncHeader = () => header?.classList.toggle("is-scrolled", window.scrollY > window.innerHeight * .08);
+      syncHeader(); window.addEventListener("scroll", syncHeader, { passive: true });
+      const setNavState = (open) => { if (!mobileNav || !navToggle) return; mobileNav.classList.toggle("open", open); mobileNav.setAttribute("aria-hidden", String(!open)); navToggle.setAttribute("aria-expanded", String(open)); document.body.classList.toggle("nav-open", open); };
+      navToggle?.addEventListener("click", () => setNavState(navToggle.getAttribute("aria-expanded") !== "true"));
+      navClose?.addEventListener("click", () => setNavState(false));
+      mobileNav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setNavState(false)));
+      const items = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries, obs) => { entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); obs.unobserve(entry.target); } }); }, { threshold: .16, rootMargin: "0px 0px -8% 0px" });
+        items.forEach((item) => observer.observe(item));
+      } else { items.forEach((item) => item.classList.add("is-visible")); }
+      const openLightbox = (src, alt, caption, trigger) => { if (!lightbox || !lightboxImage) return; lightboxSource = trigger || null; lightboxImage.src = src; lightboxImage.alt = alt || ""; if (lightboxCaption) lightboxCaption.textContent = caption || alt || ""; lightbox.classList.add("open"); lightbox.setAttribute("aria-hidden", "false"); document.body.classList.add("lightbox-open"); };
+      const closeLightbox = () => { if (!lightbox || !lightboxImage) return; lightbox.classList.remove("open"); lightbox.setAttribute("aria-hidden", "true"); document.body.classList.remove("lightbox-open"); lightboxImage.src = ""; if (lightboxCaption) lightboxCaption.textContent = ""; if (lightboxSource instanceof HTMLElement) lightboxSource.focus(); };
+      document.querySelectorAll("[data-lightbox]").forEach((link) => { link.addEventListener("click", (event) => { event.preventDefault(); const image = link.querySelector("img"); openLightbox(link.getAttribute("href") || image?.src || "", image?.alt || "", link.getAttribute("data-caption") || image?.alt || "", link); }); });
+      lightbox?.addEventListener("click", (event) => { if (event.target === lightbox || event.target.closest("[data-lightbox-close]")) closeLightbox(); });
+      document.addEventListener("keydown", (event) => { if (event.key === "Escape") { setNavState(false); closeLightbox(); } });
+      document.querySelectorAll(".faq-item").forEach((item, index) => {
+        const button = item.querySelector("[data-faq-toggle]");
+        const panel = item.querySelector("[data-faq-panel]");
+        const setOpen = (open) => { item.classList.toggle("is-open", open); button?.setAttribute("aria-expanded", String(open)); if (panel) panel.style.maxHeight = open ? `${panel.scrollHeight}px` : "0px"; };
+        setOpen(index === 0);
+        button?.addEventListener("click", () => { const willOpen = !item.classList.contains("is-open"); document.querySelectorAll(".faq-item").forEach((other) => { const otherButton = other.querySelector("[data-faq-toggle]"); const otherPanel = other.querySelector("[data-faq-panel]"); const isCurrent = other === item && willOpen; other.classList.toggle("is-open", isCurrent); otherButton?.setAttribute("aria-expanded", String(isCurrent)); if (otherPanel) otherPanel.style.maxHeight = isCurrent ? `${otherPanel.scrollHeight}px` : "0px"; }); });
+      });
+      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        const dot = document.querySelector(".cursor-dot"); const ring = document.querySelector(".cursor-ring"); let x = window.innerWidth / 2; let y = window.innerHeight / 2; let rx = x; let ry = y;
+        const render = () => { const scale = document.body.classList.contains("cursor-down") ? .82 : document.body.classList.contains("cursor-hover") ? 1.25 : 1; rx += (x - rx) * .18; ry += (y - ry) * .18; if (dot) dot.style.transform = `translate(${x}px, ${y}px)`; if (ring) ring.style.transform = `translate(${rx}px, ${ry}px) scale(${scale})`; window.requestAnimationFrame(render); };
+        window.addEventListener("mousemove", (event) => { x = event.clientX; y = event.clientY; dot?.classList.add("is-visible"); ring?.classList.add("is-visible"); }, { passive: true });
+        window.addEventListener("mousedown", () => document.body.classList.add("cursor-down"));
+        window.addEventListener("mouseup", () => document.body.classList.remove("cursor-down"));
+        document.querySelectorAll("a,button,iframe").forEach((element) => { element.addEventListener("mouseenter", () => document.body.classList.add("cursor-hover")); element.addEventListener("mouseleave", () => document.body.classList.remove("cursor-hover")); });
+        render();
+      }
+    })();
+  </script>
 </body>
 </html>
-
-
-
-
