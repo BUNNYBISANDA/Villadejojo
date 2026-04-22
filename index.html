@@ -109,6 +109,8 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="site-upgrades.css" />
+  <script src="site-upgrades.js" defer></script>
 </head>
 <body>
   <div class="cursor-dot" aria-hidden="true"></div>
@@ -164,12 +166,22 @@
     </section>
     <section class="section section--tight" id="rooms">
       <div class="wide">
-        <div class="section-head" data-reveal><p class="section-label">Rooms</p><h2>Three room stories, each framed with its own mood.</h2><p>Each stay experience leans into a different kind of escape, from a king-bed sanctuary to a balcony retreat and a family room that still feels considered and beautifully composed.</p></div>
+        <div class="section-head" data-reveal><p class="section-label">Rooms</p><h2>Three room stories, each framed with its own mood.</h2><p>Each stay experience leans into a different kind of escape, from a king-bed sanctuary to a balcony retreat and the Garden Villa, which still feels considered and beautifully composed.</p></div>
         <div class="rooms-grid">
-          <a class="room-card" href="rooms.html#family-room" data-reveal><img src="images/family.jpg" alt="Family room at Villa de Jojo" /><div class="room-copy"><span class="room-index">I / Superior Villa</span><h3>Flexible, spacious, still elevated.</h3><div class="room-meta"><span> Up to 5 Guests</span><span>Shared Stay</span><span>Warm Design</span></div><p class="room-desc">A more expansive setup for small families or friends who want comfort, function, and the same boutique sensibility.</p><span class="room-cta">View on rooms page</span></div></a>
+          <a class="room-card" href="rooms.html#family-room" data-reveal><img src="images/family.jpg" alt="Garden Villa at Villa de Jojo" /><div class="room-copy"><span class="room-index">I / Garden Villa</span><h3>Flexible, spacious, still elevated.</h3><div class="room-meta"><span>Up to 5 Guests</span><span>Shared Stay</span><span>Garden View</span></div><p class="room-desc">A more expansive first-floor setup for small families or friends who want comfort, function, and the same boutique sensibility.</p><span class="room-cta">View on rooms page</span></div></a>
           <a class="room-card" href="rooms.html#garden-king" data-reveal><img src="images/suite.jpg" alt="King room at Villa de Jojo" /><div class="room-copy"><span class="room-index">II / Suite with Garden View</span><h3>Quiet, cocooned, and generous.</h3><div class="room-meta"><span>3 Guests</span><span>King Bed</span><span>Ensuite Feel</span></div><p class="room-desc">A calm bedroom with softened light, tactile finishes, and the kind of atmosphere that makes late mornings easy.</p><span class="room-cta">Explore the room</span></div></a>
           <a class="room-card" href="rooms.html#balcony-room" data-reveal><img src="images/double.jpg" alt="Balcony room with tropical outlook at Villa de Jojo" /><div class="room-copy"><span class="room-index">III / Deluxe Double Room</span><h3>Open air, filtered shade, tropical outlook.</h3><div class="room-meta"><span>2 Guests</span><span>Balcony Access</span><span>Garden View</span></div><p class="room-desc">For guests who want a little more breeze and a stronger connection to the palms, the pool, and the villa's outdoor rhythm.</p><span class="room-cta">See room details</span></div></a>
         </div>
+      </div>
+    </section>
+    <section class="section phase-section room-compare-section" id="room-comparison" aria-labelledby="room-comparison-title">
+      <div class="wide">
+        <div class="section-head phase-section-head" data-reveal>
+          <p class="section-label">Choose Your Stay</p>
+          <h2 id="room-comparison-title">Compare the room moods at a glance.</h2>
+          <p>For guests choosing quickly, this gives the practical differences without losing the feeling of each room.</p>
+        </div>
+        <div class="room-compare-grid" data-room-comparison data-reveal></div>
       </div>
     </section>
     <section class="section section--tint" id="facilities">
@@ -187,13 +199,7 @@
     <section class="section" id="gallery">
       <div class="wide">
         <div class="section-head" data-reveal><p class="section-label">Gallery</p><h2>Composed like a travel editorial, lived like a private hideaway.</h2><p>A tighter visual sequence of the spaces guests remember most: the pool, the bedrooms, the view lines, the pantry details, and the balcony's quiet transition into the garden.</p></div>
-        <div class="gallery-grid">
-          <a class="gallery-item" href="images/poolview.jpg" data-lightbox data-caption="Poolside calm under tropical light."><img src="images/poolview.jpg" alt="Pool at Villa de Jojo" /><span>Pool view</span></a>
-          <a class="gallery-item" href="images/bedroom.jpg" data-lightbox data-caption="Bedroom styling with softened daylight."><img src="images/bedroom.jpg" alt="Bedroom styling at Villa de Jojo" /><span>Bedroom</span></a>
-          <a class="gallery-item" href="images/view.jpg" data-lightbox data-caption="Open sightlines and a calmer pace."><img src="images/view.jpg" alt="View from Villa de Jojo" /><span>View</span></a>
-          <a class="gallery-item" href="images/pantry.jpg" data-lightbox data-caption="The details that make the stay feel looked after."><img src="images/pantry.jpg" alt="Pantry detail at Villa de Jojo" /><span>Pantry</span></a>
-          <a class="gallery-item" href="images/balcony.jpg" data-lightbox data-caption="A balcony transition into palms and shade."><img src="images/balcony.jpg" alt="Balcony at Villa de Jojo" /><span>Balcony</span></a>
-        </div>
+        <div class="phase-gallery" data-premium-gallery data-reveal></div>
       </div>
     </section>
     <section class="section section--soft" id="location">
@@ -211,11 +217,54 @@
         <div class="map-card" data-reveal="right"><iframe title="Map showing Villa de Jojo in Galle" loading="lazy" src="https://www.google.com/maps?q=6.0542019,80.2149922&z=17&output=embed"></iframe></div>
       </div>
     </section>
+    <section class="section phase-section" id="local-area" aria-labelledby="local-area-title">
+      <div class="wide phase-local-shell">
+        <div class="section-head phase-section-head" data-reveal>
+          <p class="section-label">Around the Villa</p>
+          <h2 id="local-area-title">A quieter base for Galle, beaches, and slow coastal days.</h2>
+          <p>Villa de Jojo sits around 3 km from Galle Fort, close enough for easy plans while keeping the stay peaceful when you return.</p>
+        </div>
+        <div data-local-area data-reveal></div>
+      </div>
+    </section>
     <section class="section section--tight" id="contact">
-      <div class="wide contact-panel"><div class="contact-grid">
-        <div class="contact-copy" data-reveal="left"><p class="section-label">Contact</p><h2>Plan the stay, ask a question, or write ahead.</h2><p>For availability, direct questions, or a pre-arrival note, reach out here or reserve instantly through Booking.com.</p><ul class="contact-links"><li><strong>Email</strong><a href="mailto:villadejojo@gmail.com">villadejojo@gmail.com</a></li><li><strong>WhatsApp</strong><a href="https://wa.me/+94775671678" target="_blank" rel="noopener">+94 775 671 678</a></li><li><strong>Instagram</strong><a href="https://www.instagram.com/villadejojo/" target="_blank" rel="noopener">@villadejojo</a></li></ul><form class="contact-form" action="mailto:villadejojo@gmail.com" method="post" enctype="text/plain" data-mailto-form><input type="text" name="name" placeholder="Your name" required /><input type="email" name="email" placeholder="Email address" required /><input type="text" name="dates" placeholder="Travel dates or stay window" /><textarea name="notes" placeholder="Tell Villa de Jojo about your stay, arrival, or room preferences."></textarea><button class="button button--gold" type="submit">Compose Email</button></form></div>
-        <div class="contact-reviews" data-reveal="right"><p class="section-label">Guest Notes</p><div class="review-stack"><article class="review-card"><strong>Guest from Spain</strong><h3>The most beautiful villa of the trip.</h3><p>The feeling guests return to is consistent: carefully kept spaces, thoughtful hospitality, and a stay that feels more personal than transactional.</p></article><article class="review-card"><strong>Family Stay</strong><h3>Warm hosts, effortless arrival.</h3><p>Families often remember how responsive the team is, from practical help to the small gestures that make the house feel genuinely welcoming.</p></article></div><a class="text-link" href="#" data-booking-link>Read more on Booking.com</a></div>
-      </div></div>
+      <div class="wide contact-panel">
+        <div class="contact-grid phase-contact-grid">
+          <div class="contact-copy" data-reveal="left">
+            <p class="section-label">Contact</p>
+            <h2>Plan the stay, ask a question, or write ahead.</h2>
+            <p>For availability, direct questions, or a pre-arrival note, reach out here or reserve instantly through Booking.com.</p>
+            <ul class="contact-links">
+              <li><strong>Email</strong><a href="mailto:villadejojo@gmail.com">villadejojo@gmail.com</a></li>
+              <li><strong>WhatsApp</strong><a href="https://wa.me/94775671678" target="_blank" rel="noopener">+94 775 671 678</a></li>
+              <li><strong>Instagram</strong><a href="https://www.instagram.com/villadejojo/" target="_blank" rel="noopener">@villadejojo</a></li>
+            </ul>
+            <form class="phase-inquiry-card phase-inquiry-card--dark" data-inquiry-form data-inquiry-context="homepage">
+              <div class="phase-form-head">
+                <strong>Quick availability note</strong>
+                <span>Send a polished message by WhatsApp or email.</span>
+              </div>
+              <div class="phase-form-grid">
+                <label>Check-in<input type="date" name="checkin" required /></label>
+                <label>Check-out<input type="date" name="checkout" required /></label>
+                <label>Guests<select name="guests" required><option value="">Select</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option></select></label>
+                <label>Preferred room<select name="room"><option value="Not sure yet">Not sure yet</option><option>Suite with Garden View</option><option>Deluxe Double Room</option><option>Garden Villa</option></select></label>
+              </div>
+              <label>Message<textarea name="message" rows="3" placeholder="Tell us your preferred room, arrival time, or anything you would like arranged."></textarea></label>
+              <div class="phase-form-actions">
+                <button class="button button--gold" type="submit" data-inquiry-action="whatsapp">Send via WhatsApp</button>
+                <button class="button button--ghost" type="submit" data-inquiry-action="email">Send via Email</button>
+              </div>
+              <p class="phase-form-feedback" data-inquiry-feedback role="status" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="contact-reviews phase-proof-panel" data-reveal="right">
+            <p class="section-label">Guest Notes</p>
+            <div data-review-wall data-review-limit="3" data-review-tone="dark"></div>
+            <a class="text-link" href="#" data-booking-link>View on Booking.com</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
   <footer class="site-footer"><div class="wide footer-grid"><a class="brand" href="index.html" aria-label="Villa de Jojo home"><strong>Villa de Jojo</strong><span>Boutique Villa in Galle</span></a><nav class="footer-nav" aria-label="Footer"><a href="#about">About</a><a href="rooms.html">Rooms</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><div class="footer-social"><a class="icon-link" href="https://www.instagram.com/villadejojo/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm8.7 1.8a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8ZM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 1.8A3.2 3.2 0 1 1 8.8 12 3.2 3.2 0 0 1 12 8.8Z" /></svg></a><a class="icon-link" href="https://www.facebook.com/villadejojo" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.24-1.4 1.45-1.4h1.55V4.8a18.9 18.9 0 0 0-2.26-.12c-2.24 0-3.78 1.37-3.78 3.88v2.16H8v2.9h2.34V21h3.06Z" /></svg></a><a class="icon-link booking" href="#" data-booking-link aria-label="Booking.com">BK</a></div></div></footer>
