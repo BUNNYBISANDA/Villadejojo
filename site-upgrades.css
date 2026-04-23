@@ -1,4 +1,54 @@
 /* Phase conversion and experience layer: shared by index.html and rooms.html. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@supports not (overflow: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+.container,
+.wide,
+.section,
+main,
+.phase-section,
+.room-compare-grid,
+.room-compare-card,
+.phase-inquiry-layout,
+.phase-inquiry-card,
+.phase-proof-layout,
+.phase-review-card,
+.phase-gallery,
+.phase-gallery-tabs,
+.phase-gallery-grid,
+.phase-gallery-card,
+.phase-essentials-layout,
+.phase-essentials-panel,
+.phase-essential-card,
+.phase-local-shell,
+.phase-local-grid,
+.phase-local-card,
+.phase-day-strip,
+.phase-sticky-booking,
+.phase-sticky-inner,
+.phase-sticky-actions,
+.phase-wa-float,
+.phase-wa-menu {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .phase-section {
   background:
     radial-gradient(circle at top left, rgba(184,154,94,.08), transparent 30%),
@@ -131,12 +181,15 @@
   flex-wrap: wrap;
   gap: .7rem;
   margin-top: .15rem;
+  min-width: 0;
 }
 
 .phase-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
+  min-width: 0;
   min-height: 2.9rem;
   padding: .75rem 1.05rem;
   border-radius: 999px;
@@ -304,6 +357,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: .75rem;
+  min-width: 0;
 }
 
 .phase-form-feedback {
@@ -459,12 +513,15 @@
 .phase-sticky-actions {
   display: flex;
   gap: .45rem;
+  min-width: 0;
 }
 
 .phase-sticky-actions a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
+  min-width: 0;
   min-height: 2.75rem;
   padding: .65rem .95rem;
   border-radius: 999px;
@@ -491,12 +548,14 @@
   display: grid;
   justify-items: end;
   gap: .55rem;
+  max-width: calc(100dvw - 2rem);
 }
 
 .phase-wa-menu {
   display: grid;
   gap: .35rem;
-  width: min(16rem, calc(100vw - 2rem));
+  width: min(16rem, calc(100dvw - 2rem));
+  max-width: 100%;
   padding: .65rem;
   border: 1px solid rgba(10,26,18,.08);
   border-radius: 1.1rem;
@@ -530,6 +589,8 @@
 .phase-wa-button {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
+  min-width: 0;
   gap: .55rem;
   min-height: 3.35rem;
   padding: .76rem 1rem;
@@ -563,6 +624,7 @@
   flex-wrap: wrap;
   gap: .55rem;
   margin-bottom: 1.15rem;
+  max-width: 100%;
 }
 
 .phase-gallery-tab {
@@ -675,6 +737,7 @@
 
 .phase-gallery-copy {
   display: grid;
+  min-width: 0;
   gap: .55rem;
   padding: 1rem 1.05rem 1.15rem;
 }
@@ -1021,8 +1084,19 @@
 }
 
 @media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    overflow-x: clip;
+  }
+
   body.phase-widgets-ready {
     padding-bottom: calc(6.25rem + env(safe-area-inset-bottom));
+  }
+
+  [data-reveal="left"],
+  [data-reveal="right"] {
+    transform: translateY(2rem);
   }
 
   .room-compare-grid {
@@ -1044,13 +1118,21 @@
 
   .phase-gallery-tabs {
     overflow-x: auto;
+    overscroll-behavior-inline: contain;
     flex-wrap: nowrap;
     padding-bottom: .15rem;
+    max-width: 100%;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .phase-gallery-tabs::-webkit-scrollbar {
+    display: none;
   }
 
   .phase-gallery-tab {
     flex: 0 0 auto;
+    max-width: calc(100dvw - 2rem);
   }
 
   .phase-gallery-grid,
@@ -1098,14 +1180,18 @@
   .phase-form-actions,
   .phase-form-actions .button {
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
 
   .phase-sticky-booking {
     left: 0;
     right: 0;
     bottom: 0;
-    width: 100%;
+    width: 100dvw;
+    max-width: 100dvw;
     transform: translateY(100%);
+    overflow-x: clip;
   }
 
   .phase-sticky-booking.is-visible,
@@ -1119,6 +1205,7 @@
     gap: .55rem;
     padding: .62rem .72rem calc(.72rem + env(safe-area-inset-bottom));
     border-radius: 1.25rem 1.25rem 0 0;
+    width: 100%;
   }
 
   .phase-sticky-copy {
@@ -1127,8 +1214,9 @@
 
   .phase-sticky-actions {
     display: grid;
-    grid-template-columns: 1.1fr .9fr .9fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, .9fr);
     gap: .4rem;
+    width: 100%;
   }
 
   .phase-sticky-actions a {
@@ -1136,16 +1224,26 @@
     padding: .55rem .45rem;
     font-size: .64rem;
     letter-spacing: .08em;
+    line-height: 1.12;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .phase-wa-float {
     right: .7rem;
     bottom: calc(5.45rem + env(safe-area-inset-bottom));
+    max-width: calc(100dvw - 1.4rem);
+  }
+
+  .phase-wa-menu {
+    width: min(16rem, calc(100dvw - 1.4rem));
   }
 
   .phase-wa-button {
     min-height: 3rem;
     padding: .72rem;
+    max-width: 3.2rem;
   }
 
   .phase-wa-label {

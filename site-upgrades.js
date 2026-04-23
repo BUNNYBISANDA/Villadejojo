@@ -16,7 +16,7 @@
       facts: {
         Guests: "Up to 3",
         Bed: "King bed",
-        Balcony: "No private balcony",
+        Balcony: "Balcony access",
         "Garden view": "Yes",
         "Best for": "Couples or solo guests",
         Mood: "Quiet, tactile, restorative",
