@@ -1090,6 +1090,22 @@ main,
     overflow-x: clip;
   }
 
+  .footer-grid {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-grid .brand {
+    justify-items: center;
+  }
+
+  .footer-nav,
+  .footer-social {
+    justify-content: center;
+    width: 100%;
+  }
+
   body.phase-widgets-ready {
     padding-bottom: calc(6.25rem + env(safe-area-inset-bottom));
   }
