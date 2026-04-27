@@ -12,6 +12,14 @@ body {
   }
 }
 
+@media (hover: hover) and (pointer: fine) {
+  html,
+  body,
+  body * {
+    cursor: none !important;
+  }
+}
+
 img,
 video,
 iframe {
@@ -342,6 +350,20 @@ main,
   color: var(--cream);
 }
 
+.phase-inquiry-card select option {
+  background: #f5f0e8;
+  color: var(--ink);
+}
+
+.phase-inquiry-card--dark select {
+  color-scheme: dark;
+}
+
+.phase-inquiry-card--dark select option {
+  background: #14231b;
+  color: var(--cream);
+}
+
 .phase-inquiry-card--dark textarea::placeholder {
   color: rgba(245,240,232,.36);
 }
@@ -656,13 +678,13 @@ main,
 
 .phase-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
 .phase-gallery-card {
   display: grid;
-  grid-column: span 4;
+  grid-column: auto;
   grid-template-rows: auto minmax(0, 1fr);
   overflow: hidden;
   border-radius: 1.55rem;
@@ -671,32 +693,15 @@ main,
   box-shadow: var(--shadow-md);
 }
 
-.phase-gallery-card:nth-child(1) {
-  grid-column: span 5;
-}
-
-.phase-gallery-card:nth-child(2) {
-  grid-column: span 4;
-}
-
-.phase-gallery-card:nth-child(3) {
-  grid-column: span 3;
-}
-
 .phase-gallery-image {
   position: relative;
   display: block;
   width: 100%;
-  min-height: 16rem;
+  min-height: 21rem;
   aspect-ratio: 4 / 3;
   overflow: hidden;
   background: var(--ink);
   cursor: pointer;
-}
-
-.phase-gallery-card:nth-child(1) .phase-gallery-image {
-  min-height: 25rem;
-  aspect-ratio: 1 / 1.02;
 }
 
 .phase-gallery-image::after {
@@ -1069,6 +1074,10 @@ main,
   }
 
   .phase-local-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .phase-gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
