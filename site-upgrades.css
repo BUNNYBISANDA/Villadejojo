@@ -18,12 +18,34 @@ body {
   body * {
     cursor: none !important;
   }
+
+  .cursor-dot,
+  .cursor-ring {
+    mix-blend-mode: difference;
+  }
+
+  .cursor-dot {
+    background: #fff;
+  }
+
+  .cursor-ring {
+    border-color: rgba(255,255,255,.82);
+    background: rgba(255,255,255,.06);
+  }
+
+  body.cursor-hover .cursor-ring {
+    background: rgba(255,255,255,.16);
+  }
 }
 
 img,
 video,
 iframe {
   max-width: 100%;
+}
+
+main [id] {
+  scroll-margin-top: calc(var(--header-height) + 1.25rem);
 }
 
 .container,
@@ -225,6 +247,76 @@ main,
   background: var(--ink);
   border-color: var(--ink);
   color: var(--cream);
+}
+
+.phase-scroll-helper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .52rem;
+  min-height: 2.8rem;
+  padding: .72rem .96rem;
+  border-radius: 999px;
+  border: 1px solid rgba(10,26,18,.1);
+  background: rgba(245,240,232,.82);
+  color: var(--ink);
+  box-shadow: 0 18px 36px rgba(10,26,18,.12);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transition: opacity .3s var(--ease), transform .35s var(--ease), border-color .35s var(--ease), background-color .35s var(--ease), color .35s var(--ease);
+}
+
+.phase-scroll-helper::after {
+  content: "";
+  width: .48rem;
+  height: .48rem;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+}
+
+.phase-scroll-helper:hover,
+.phase-scroll-helper:focus-visible {
+  transform: translateY(-2px);
+}
+
+.phase-scroll-helper:focus-visible {
+  outline: 2px solid rgba(184,154,94,.4);
+  outline-offset: 3px;
+}
+
+.phase-scroll-helper span {
+  transform: translateY(.02em);
+}
+
+.phase-scroll-helper--top {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 23;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(.5rem);
+}
+
+.phase-scroll-helper--top::after {
+  transform: rotate(-135deg) translate(-1px, -1px);
+}
+
+.phase-scroll-helper--top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+body.nav-open .phase-scroll-helper,
+body.lightbox-open .phase-scroll-helper {
+  opacity: 0 !important;
+  pointer-events: none !important;
 }
 
 .room-compare-card.is-featured .phase-button:not(.phase-button--gold) {
@@ -1231,6 +1323,18 @@ main,
   .phase-sticky-booking.is-tucked {
     transform: translateY(0);
     opacity: 1;
+  }
+
+  .phase-scroll-helper {
+    min-height: 2.7rem;
+    padding: .7rem .88rem;
+    font-size: .66rem;
+    letter-spacing: .14em;
+  }
+
+  .phase-scroll-helper--top {
+    left: .7rem;
+    bottom: calc(5.45rem + env(safe-area-inset-bottom));
   }
 
   .phase-sticky-inner {

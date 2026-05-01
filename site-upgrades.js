@@ -1,7 +1,6 @@
 (() => {
   const CONFIG = {
-    bookingUrl:
-      "https://www.booking.com/hotel/lk/villa-de-jojo.en-gb.html",
+    bookingUrl: "https://www.booking.com/hotel/lk/villa-de-jojo.en-gb.html",
     phone: "94775671678",
     email: "villadejojo@gmail.com",
   };
@@ -290,6 +289,46 @@
       link.target = "_blank";
       link.rel = "noopener";
     });
+  }
+
+  function bindCursorHoverState(element) {
+    if (!element || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+    element.addEventListener("mouseenter", () => {
+      document.body.classList.add("cursor-hover");
+    });
+
+    element.addEventListener("mouseleave", () => {
+      document.body.classList.remove("cursor-hover");
+    });
+  }
+
+  function createBackToTopButton() {
+    if (document.querySelector(".phase-scroll-helper--top")) return;
+
+    const button = document.createElement("button");
+    const hero = document.querySelector(".hero, .subhero");
+
+    button.type = "button";
+    button.className = "phase-scroll-helper phase-scroll-helper--top";
+    button.setAttribute("aria-label", "Back to top");
+    button.innerHTML = "<span>Top</span>";
+    button.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    const syncVisibility = () => {
+      const heroThreshold = hero ? hero.offsetHeight * 0.72 : 0;
+      const viewportThreshold = window.innerHeight * 0.9;
+      const threshold = Math.max(heroThreshold, viewportThreshold);
+      button.classList.toggle("is-visible", window.scrollY > threshold);
+    };
+
+    bindCursorHoverState(button);
+    document.body.appendChild(button);
+    syncVisibility();
+    window.addEventListener("scroll", syncVisibility, { passive: true });
+    window.addEventListener("resize", syncVisibility);
   }
 
   function renderRoomComparisons() {
@@ -799,6 +838,7 @@
     renderReviews();
     initInquiryForms();
     initGalleryLightboxNavigation();
+    createBackToTopButton();
     createStickyBookingBar();
     createWhatsAppFloat();
     setBookingLinks();
