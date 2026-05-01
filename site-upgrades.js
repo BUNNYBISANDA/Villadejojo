@@ -1,7 +1,7 @@
 (() => {
   const CONFIG = {
     bookingUrl:
-      "https://www.booking.com/hotel/lk/villa-jojo.en-gb.html?aid=357028&label=bin859jc-10CAsohQFCCnZpbGxhLWpvam9IM1gDaN0BiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALCrf7FBsACAdICJDVmZmZjNDc2LWM1ZmYtNDgxNi05ZDU1LWU1MWFjNjM0MWI1N9gCAeACAQ&sid=a475f18d5b8989c9348c1bdf59bc5f87&dest_id=-2217578&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1757386486&srpvid=df5e1474835402e7&type=total&ucfs=1#hp_facilities_box",
+      "https://www.booking.com/hotel/lk/villa-de-jojo.en-gb.html",
     phone: "94775671678",
     email: "villadejojo@gmail.com",
   };
