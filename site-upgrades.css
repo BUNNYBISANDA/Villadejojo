@@ -567,13 +567,16 @@ main,
   right: 1rem;
   bottom: 1rem;
   z-index: 25;
-  display: grid;
-  justify-items: end;
-  gap: .55rem;
+  display: block;
+  width: fit-content;
   max-width: calc(100dvw - 2rem);
+  pointer-events: none;
 }
 
 .phase-wa-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + .55rem);
   display: grid;
   gap: .35rem;
   width: min(16rem, calc(100dvw - 2rem));
@@ -587,6 +590,11 @@ main,
   transform: translateY(.4rem);
   pointer-events: none;
   transition: opacity .25s var(--ease), transform .25s var(--ease);
+}
+
+.phase-wa-button,
+.phase-wa-menu {
+  pointer-events: auto;
 }
 
 .phase-wa-float.is-open .phase-wa-menu {
